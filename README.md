@@ -14,6 +14,10 @@ Topics: Version Control Systems, Git Fundamentals, Git Commands, GitHub, Branchi
 | Centralized VCS              | Stores project history on a central server.                             |
 | Distributed VCS              | Each clone contains repository history.                                 |
 
+
+
+![Centralized vs distributed version control](images/git-vcs.svg)
+
 ### Brief History and Evolution
 
 | Year | Technology | Significance                |
@@ -36,27 +40,7 @@ Topics: Version Control Systems, Git Fundamentals, Git Commands, GitHub, Branchi
 
 ### Git Workflow
 
-Working Directory
-
-Modify project files
-
-git add
-
-Staging Area
-
-Prepare changes
-
-git commit
-
-Local Repository
-
-Store commit history
-
-git push
-
-Remote Repository (GitHub)
-
-Share and collaborate
+![Git architecture](images/git-architecture.svg)
 
 ## 2. Git Installation and Initial Setup
 
@@ -92,6 +76,9 @@ git config --list
 ## 3. Git Fundamentals and Basic Commands
 
 ### Important Terminology
+
+![Git file lifecycle](images/git-lifecycle.svg)
+
 
 | Term       | Definition                     |
 | ---------- | ------------------------------ |
@@ -189,6 +176,9 @@ Points to Remember: `git fetch` downloads remote updates, `git pull` fetches and
 
 ### Git Branches
 
+![Git branching](images/git-branching.svg)
+
+
 Definition: A branch provides an independent line of development.
 
 ```
@@ -217,6 +207,9 @@ git branch -d feature
 
 ### Git Rebase
 
+![Merge vs rebase](images/git-merge-rebase.svg)
+
+
 Definition: Replays commits on another base, rewriting their commit IDs.
 
 ```
@@ -226,6 +219,9 @@ git rebase main
 ```
 
 ### Git Cherry-Pick
+
+![Cherry-pick](images/git-cherry-pick.svg)
+
 
 Definition: Applies changes from a selected commit to the current branch.
 
@@ -289,6 +285,9 @@ git merge --abort
 
 ## 7. Git Stashing
 
+![Git stash](images/git-stash.svg)
+
+
 Definition: Temporarily saves uncommitted changes without creating a regular commit.
 
 ```
@@ -314,6 +313,9 @@ git stash pop
 Remember: `apply` retains the stash entry; `pop` removes it after successful application. By default, untracked files are not stashed; use `git stash -u` to include them.
 
 ## 8. Git Rollback Techniques
+
+![Reset vs revert](images/git-reset-revert.svg)
+
 
 ### Git Reset
 
@@ -409,3 +411,27 @@ Tasks:
 Deliverable: GitHub repository URL, commit history, branch history, and completed practical exercises.
 
 Training Outcome: Learners will be able to manage Git repositories, collaborate through GitHub, work with branches, resolve conflicts, and safely manage changes and rollbacks.
+
+## 12. Branching strategies and collaboration
+
+### Git Flow
+
+![Git Flow](images/git-git-flow.svg)
+
+### Trunk-based development
+
+![Trunk-based development](images/git-trunk.svg)
+
+### Pull request workflow
+
+![Pull request workflow](images/git-pull-request.svg)
+
+## 13. Git in DevOps
+
+![Git in DevOps](images/git-devops.svg)
+
+## 14. Troubleshooting decision chart
+
+![Git troubleshooting](images/git-troubleshooting.svg)
+
+See [Git concept diagrams and comparison tables](GIT-DIAGRAMS.md) for additional explanations and Mermaid source.
